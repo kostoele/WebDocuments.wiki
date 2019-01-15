@@ -1,7 +1,8 @@
 ### TODO LIST
 
 IMPROVEMENTS [No points lost]
-- The `<title> `content in the` <head> `element is wrong in several HTML files
+
+_**`#READYYY`**_ The `<title> `content in the` <head> `element is wrong in several HTML files
 
 - There are too many classes defined in the elements that are not defined in the CSS file and they could be removed from the HTML elements.
 
@@ -14,9 +15,11 @@ at the top of all HTML files.
 
 - HTML and CSS not well indented making it difficult to read and identify possible mistakes
 
-Implement the accessibility requirements explained in the lecture, i.e.
+
 
 # A. Make your website accessible
+Implement the accessibility requirements explained in the lecture, i.e.
+
 * No frames and no table layouts.
 * Pages must also be readable without CSS.
 * Provide a breadcrumb navigation.
