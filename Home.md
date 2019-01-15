@@ -14,8 +14,40 @@ at the top of all HTML files.
 
 - HTML and CSS not well indented making it difficult to read and identify possible mistakes
 
+Implement the accessibility requirements explained in the lecture, i.e.
 
-deutsch:
+# A. Make your website accessible
+* No frames and no table layouts.
+* Pages must also be readable without CSS.
+* Provide a breadcrumb navigation.
+* The font size must be scalable.
+* For emphasizing elements, do not only use color
+* The foreground and background colors must contrast sufficiently with each other (and must not combine red with green or blue with green).
+* Don't use white font color with a dark background color.
+* Provide a monochromatic alternate stylesheet.
+* Provide textual alternatives for non-textual content.
+* Define access keys for important navigation options (using the accesskey attribute).
+* Enumerate all navigation options with the tabindex attribute to allow selecting them with the tab key.
+
+Validate your website with the following accessibility validator:
+# `Cynthia:[http://www.cynthiasays.com/]`
+
+# B. Add semantic annotations
+... using RDFa Lite with the vocabularies of schema.org, Dublin Core and Creative Commons. This means that you have to annotate
+
+content about entities supported by schema.org, such as people, events, music, video, etc., with the help of the corresponding schema.org entity types;
+the metadata of your webpages (author, creation date, etc.) with the help of the corresponding Dublin Core properties; and
+Creative Commons license information with the help of the corresponding Creative Commons classes and properties.
+Test your annotations with Google's structured data testing tool.
+
+# C. Improve your site with JavaScript
+Choose one of the following projects:
+
+Implement an adaptive main navigation menu, e.g., based on the technique described in this article, or, even better, based on prioritizing menu items as discussed in The Priority+ Navigation Pattern and implemented in PriorityNavigation.js.
+Add a composite animation to one (or more) of your web pages, Using the Web Animation API.
+***
+
+### Deutsch:
 
 Aufgabe 2c
 Projektzuordnung 2c: Verbessern Sie Ihre Website
@@ -95,6 +127,5 @@ am Anfang aller HTML-Dateien.
 * Enumerate all navigation options with the tabindex attribute to allow selecting them with the tab key.
 Validate your website with the following accessibility validator:
 
-Cynthia:[http://www.cynthiasays.com/]
+# `Cynthia:[http://www.cynthiasays.com/]`
 
-Cynthia:[http://www.cynthiasays.com/]
