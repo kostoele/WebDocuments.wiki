@@ -14,6 +14,68 @@ at the top of all HTML files.
 
 - HTML and CSS not well indented making it difficult to read and identify possible mistakes
 
+
+deutsch:
+
+Aufgabe 2c
+Projektzuordnung 2c: Verbessern Sie Ihre Website
+
+Diese Aufgabe ist der dritte Teil unseres Website-Design- und -Entwicklungsprojekts, in dem Sie die Website verbessern, um (a) besser zugänglich, (b) besser durchsuchbar und (c) interaktiver / anpassungsfähiger.
+A. Machen Sie Ihre Website zugänglich
+
+Implementieren Sie die in der Vorlesung erläuterten Anforderungen an die Barrierefreiheit, d.
+
+    Keine Frames und keine Tabellenlayouts.
+    Seiten müssen auch ohne CSS lesbar sein.
+    Bieten Sie eine Navigationspfadnavigation.
+    Die Schriftgröße muss skalierbar sein.
+    Verwenden Sie zum Hervorheben von Elementen nicht nur Farbe
+    Die Vordergrund- und Hintergrundfarben müssen ausreichend kontrastiert sein (und dürfen nicht Rot mit Grün oder Blau mit Grün kombinieren).
+    Verwenden Sie keine weiße Schriftfarbe mit dunkler Hintergrundfarbe.
+    Stellen Sie ein einfarbiges alternatives Stylesheet bereit.
+    Stellen Sie Textalternativen für nicht-textlichen Inhalt bereit.
+    Definieren Sie Zugriffstasten für wichtige Navigationsoptionen (mithilfe des Attributs accesskey).
+    Zählen Sie alle Navigationsoptionen mit dem Attribut tabindex auf, um sie mit der Tabulatortaste auswählen zu können.
+
+Validieren Sie Ihre Website mit dem folgenden Validator für Barrierefreiheit:
+
+    Cynthia: [http://www.cynthiasays.com/]
+
+B. Fügen Sie semantische Anmerkungen hinzu
+
+... mit RDFa Lite mit den Vokabeln von schema.org, Dublin Core und Creative Commons. Das bedeutet, dass Sie Anmerkungen hinzufügen müssen
+
+    Inhalte über von schema.org unterstützte Entitäten wie Personen, Ereignisse, Musik, Video usw. mit Hilfe der entsprechenden Entitätstypen von schema.org;
+    die Metadaten Ihrer Webseiten (Autor, Erstellungsdatum usw.) mit Hilfe der entsprechenden Dublin Core-Eigenschaften; und
+    Creative Commons-Lizenzinformationen mit Hilfe der entsprechenden Creative Commons-Klassen und -Eigenschaften.
+
+Testen Sie Ihre Anmerkungen mit dem Testwerkzeug für strukturierte Daten von Google.
+C. Verbessern Sie Ihre Site mit JavaScript
+
+Wählen Sie eines der folgenden Projekte:
+
+    Implementieren Sie ein adaptives Hauptnavigationsmenü, z. B. basierend auf der in diesem Artikel beschriebenen Technik, oder noch besser basierend auf der Priorisierung von Menüelementen, wie in Priority + Navigation Pattern beschrieben und in PriorityNavigation.js implementiert.
+    Fügen Sie einer (oder mehreren) Ihrer Webseiten eine zusammengesetzte Animation hinzu. Verwenden Sie die Webanimations-API.
+
+VERBESSERUNGEN [Keine Punkte verloren]
+- Der <title> -Inhalt im <head> -Element ist in mehreren HTML-Dateien falsch
+
+- In den Elementen sind zu viele Klassen definiert, die nicht in der CSS-Datei definiert sind, und sie könnten aus den HTML-Elementen entfernt werden.
+
+- Unnötige Verwendung von
+  "<? xml version =" 1.0 "coding =" UTF-8 "?>
+  <! DOCTYPE html
+          PUBLIC "- // W3C // DTD XHTML 1.0 Transitional // DE"
+          "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> "
+am Anfang aller HTML-Dateien.
+
+- HTML und CSS sind nicht gut eingerückt, was das Lesen und Erkennen möglicher Fehler erschwert
+
+- Wird von Großbuchstaben wie TABLE, TH oder TR verwendet. Obwohl der Code funktioniert, wird empfohlen, alle Elementnamen von Fall zu Kleinbuchstaben zu homogenisieren.
+
+- Konsolidieren Sie "html" -Einträge in der Datei "Testgrid.css"
+
+
 - Used of uppercase element names like TABLE, TH or TR. Although the code works, it is advised to homogenize all element names case to lowercase.
 
 - Consolidate "html" entries in the Testgrid.css file
