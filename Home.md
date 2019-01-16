@@ -6,12 +6,12 @@ _**`#READYYY`**_ The `<title> `content in the` <head> `element is wrong in sever
 
 - There are too many classes defined in the elements that are not defined in the CSS file and they could be removed from the HTML elements.
 
-- Unnecessary use of
-  `"<?xml version="1.0" encoding="UTF-8"?>`
-  `<!DOCTYPE html`
-          `PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"`
-          `"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">"`
-at the top of all HTML files.
+_**`#READYYY`**__ Unnecessary use of`
+  ``"<?xml version="1.0" encoding="UTF-8"?>``
+  ``<!DOCTYPE html``
+          ``PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"``
+          ``"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">"``
+`at the top of all HTML files.`
 
 - HTML and CSS not well indented making it difficult to read and identify possible mistakes
 
