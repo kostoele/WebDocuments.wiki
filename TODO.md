@@ -22,8 +22,8 @@ Implement the accessibility requirements explained in the lecture, i.e.
 
 * No frames and no table layouts.
 * Pages must also be readable without CSS.
-_**`#READYYY`**_* Provide a breadcrumb navigation.
-_**`#inArbeit`**_* The font size must be scalable.
+*_**`#READYYY`**_ Provide a breadcrumb navigation.
+*_**`#inArbeit`**_ The font size must be scalable.
 * For emphasizing elements, do not only use color
 * The foreground and background colors must contrast sufficiently with each other (and must not combine red with green or blue with green).
 * Don't use white font color with a dark background color.
