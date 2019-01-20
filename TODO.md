@@ -20,14 +20,14 @@ _**`#READYYY`**_ - HTML and CSS not well indented making it difficult to read an
 # A. Make your website accessible
 Implement the accessibility requirements explained in the lecture, i.e.
 
-* No frames and no table layouts.
-* Pages must also be readable without CSS.
+* _**`#OK`**_ No frames and no table layouts.
+* _**`#Ok bis auf Musik/Video`**_Pages must also be readable without CSS.
 * _**`#READYYY`**_ Provide a breadcrumb navigation.
 * _**`#inArbeit`**_ The font size must be scalable.
-* For emphasizing elements, do not only use color
+* _**`#Ok`**_ For emphasizing elements, do not only use color
 * The foreground and background colors must contrast sufficiently with each other (and must not combine red with green or blue with green).
 * Don't use white font color with a dark background color.
-* Provide a monochromatic alternate stylesheet.
+* _**`#READYYY`**_ Provide a monochromatic alternate stylesheet.
 * Provide textual alternatives for non-textual content.
 * Define access keys for important navigation options (using the accesskey attribute).
 * Enumerate all navigation options with the tabindex attribute to allow selecting them with the tab key.
