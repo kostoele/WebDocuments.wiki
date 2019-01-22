@@ -26,7 +26,7 @@ Implement the accessibility requirements explained in the lecture, i.e.
 * _**`#inArbeit`**_ The font size must be scalable.
 * _**`#Ok`**_ For emphasizing elements, do not only use color
 * The foreground and background colors must contrast sufficiently with each other (and must not combine red with green or blue with green).
-* Don't use white font color with a dark background color.
+* _**`#Ok`**_ Don't use white font color with a dark background color.
 * _**`#READYYY`**_ Provide a monochromatic alternate stylesheet.
 * Provide textual alternatives for non-textual content.
 * Define access keys for important navigation options (using the accesskey attribute).
