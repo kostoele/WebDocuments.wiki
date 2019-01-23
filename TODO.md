@@ -1,5 +1,44 @@
 # TODO LIST
+##  ISSUES [Points lost]
+- No SVG file
+The logo was not converted to SVG as requested by the customer and in the assignment description. Instead the group embedded the PNG into a SVG specification. Moreover, the SVG specification was embedded in the HTML files instead of creating a separate file for this purpose.
 
+- No approval requested
+The developers did not prepare a prototype and requested the approval from the customer.
+
+- Headings and sub headings font
+The headings and sub headings do not use the Cardo font as requested by the customer and the developers did not discuss this change with the customer.
+
+- Adaptive design
+  1. Buttons on the left side bar do not scale correctly when resizing the window.
+  2. The images in the "Text tutorials" do not adapt to window resize.
+  3. Videos exceed the window height in "Video tutorials"
+
+- HTML validation error
+All HTML page failed the validation check
+
+- CSS validation error
+Testgrid.css
+27 html Parse Error --maxWidth: 1284px;
+28 html Parse Error --minWidth: 1000px;
+34 Parse Error [: hidden; scroll-behavior: smooth; } .articleArt]
+
+- Wrong image files
+Some images are not uploaded generating an error because their name was probably wrongly typed. For example, "hand3.jpg" in the index.html file that I suppose it should be "hande.jpg" according to the name pattern the group used.
+
+- Wrong use of <form> element in several places as the correct element would be <div>
+
+- Instead of use "<br><br><br><br><br><br>", the group should use some alignment instruction to centralized the text on imprint.html
+
+- Unnecessary use of <div></div> in several HTML files. For instance, inside the <header> element. The group is using these elements to define the layout of the elements in the webpage, but they should use CSS instructions instead.
+
+- Incorrect use of heading elements to change font-size of the text. For example, in the imprint.html <h3> was used to increase the size of the names of the developers.
+
+- No XML files
+The group is not handling any XML file. In the store.html there is a wrong <xml> element pointing to a nonexisting "nachricht01_17.xml" file and the data is hard-coded in the HTML file using the <table> element. The same approach was used in the "offer&search.html".
+
+- Embedded CSS in HTML
+Excessive use of CSS style definition in the HTML file. The existence of CSS and HTML is exactly to promote a better division between content (HTML) and layout (CSS).
 IMPROVEMENTS [No points lost]
 
 _**`#READYYY`**_ The `<title> `content in the` <head> `element is wrong in several HTML files
@@ -50,7 +89,7 @@ Implement an adaptive main navigation menu, e.g., based on the technique describ
 Add a composite animation to one (or more) of your web pages, Using the Web Animation API.
 ***
 
-### Deutsch:
+# Deutsch:
 
 Aufgabe 2c
 Projektzuordnung 2c: Verbessern Sie Ihre Website
@@ -76,7 +115,7 @@ Validieren Sie Ihre Website mit dem folgenden Validator für Barrierefreiheit:
 
     Cynthia: [http://www.cynthiasays.com/]
 
-B. Fügen Sie semantische Anmerkungen hinzu
+## B. Fügen Sie semantische Anmerkungen hinzu
 
 ... mit RDFa Lite mit den Vokabeln von schema.org, Dublin Core und Creative Commons. Das bedeutet, dass Sie Anmerkungen hinzufügen müssen
 
@@ -85,7 +124,7 @@ B. Fügen Sie semantische Anmerkungen hinzu
     Creative Commons-Lizenzinformationen mit Hilfe der entsprechenden Creative Commons-Klassen und -Eigenschaften.
 
 Testen Sie Ihre Anmerkungen mit dem Testwerkzeug für strukturierte Daten von Google.
-C. Verbessern Sie Ihre Site mit JavaScript
+## C. Verbessern Sie Ihre Site mit JavaScript
 
 Wählen Sie eines der folgenden Projekte:
 
