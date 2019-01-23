@@ -26,9 +26,9 @@ Testgrid.css
 - Wrong image files
 Some images are not uploaded generating an error because their name was probably wrongly typed. For example, "hand3.jpg" in the index.html file that I suppose it should be "hande.jpg" according to the name pattern the group used.
 
-- Wrong use of <form> element in several places as the correct element would be <div>
+- Wrong use of `<form> `element in several places as the correct element would be `<div>`
 
-- Instead of use "<br><br><br><br><br><br>", the group should use some alignment instruction to centralized the text on imprint.html
+- Instead of use `"<br><br><br><br><br><br>"`, the group should use some alignment instruction to centralized the text on imprint.html
 
 - Unnecessary use of <div></div> in several HTML files. For instance, inside the <header> element. The group is using these elements to define the layout of the elements in the webpage, but they should use CSS instructions instead.
 
