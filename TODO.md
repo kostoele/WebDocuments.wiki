@@ -1,9 +1,9 @@
 # TODO LIST
 ##  ISSUES [Points lost]
-- No SVG file
+_**`#READYYY`**_ No SVG file
 The logo was not converted to SVG as requested by the customer and in the assignment description. Instead the group embedded the PNG into a SVG specification. Moreover, the SVG specification was embedded in the HTML files instead of creating a separate file for this purpose.
 
-- No approval requested
+_**`#READYYY`**_ No approval requested
 The developers did not prepare a prototype and requested the approval from the customer.
 
 - Headings and sub headings font
@@ -11,13 +11,13 @@ The headings and sub headings do not use the Cardo font as requested by the cust
 
 - Adaptive design
   1. Buttons on the left side bar do not scale correctly when resizing the window.
-  2. The images in the "Text tutorials" do not adapt to window resize.
-  3. Videos exceed the window height in "Video tutorials"
+_**`#READYYY`**_ The images in the "Text tutorials" do not adapt to window resize.
+_**`#READYYY`**_ Videos exceed the window height in "Video tutorials"
 
 - HTML validation error
 All HTML page failed the validation check
 
-- CSS validation error
+_**`#READYYY`**_ CSS validation error
 Testgrid.css
 27 html Parse Error --maxWidth: 1284px;
 28 html Parse Error --minWidth: 1000px;
@@ -34,7 +34,7 @@ Some images are not uploaded generating an error because their name was probably
 
 - Incorrect use of heading elements to change font-size of the text. For example, in the imprint.html <h3> was used to increase the size of the names of the developers.
 
-- No XML files
+_**`#READYYY`**_ No XML files
 The group is not handling any XML file. In the store.html there is a wrong <xml> element pointing to a nonexisting "nachricht01_17.xml" file and the data is hard-coded in the HTML file using the <table> element. The same approach was used in the "offer&search.html".
 
 - Embedded CSS in HTML
@@ -67,8 +67,8 @@ Implement the accessibility requirements explained in the lecture, i.e.
 * The foreground and background colors must contrast sufficiently with each other (and must not combine red with green or blue with green).
 * _**`#Ok`**_ Don't use white font color with a dark background color.
 * _**`#READYYY`**_ Provide a monochromatic alternate stylesheet.
-* Provide textual alternatives for non-textual content.
-* Define access keys for important navigation options (using the accesskey attribute).
+`* Provide textual alternatives for non-textual content.`
+`* Define access keys for important navigation options (using the accesskey attribute).`
 * Enumerate all navigation options with the tabindex attribute to allow selecting them with the tab key.
 
 Validate your website with the following accessibility validator:
@@ -86,7 +86,9 @@ Test your annotations with Google's structured data testing tool.
 Choose one of the following projects:
 
 Implement an adaptive main navigation menu, e.g., based on the technique described in this article, or, even better, based on prioritizing menu items as discussed in The Priority+ Navigation Pattern and implemented in PriorityNavigation.js.
-Add a composite animation to one (or more) of your web pages, Using the Web Animation API.
+
+
+_**`#READYYY`**_Add a composite animation to one (or more) of your web pages, Using the Web Animation API.
 ***
 
 # Deutsch:
